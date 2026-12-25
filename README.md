@@ -1,3 +1,5 @@
+> **This is an early version from June 2026.** The project is now [Loop Factory](https://github.com/alexalexalex222/Loop-Factory-mcp-public). This copy stays up for its history.
+
 # super-loop-mcp — Sling
 
 **A referee for self-improving AI agent loops.** Sling mines your past agent sessions for the workflows that actually worked, tries to improve them, and refuses to call anything "better" or "done" without measured proof — and it never stops until *you* stop it.
